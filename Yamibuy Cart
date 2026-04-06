@@ -1,0 +1,55 @@
+Test Case: TC-002 
+
+Title: Verify Cart State Persistence and UI Update via Browser Navigation (Back Button). 
+
+ 
+
+Description: Verifies that an item added to the cart remains in the cart and the UI (Cart Count) reflects the correct state when the user uses the browser's "Back" button instead of the on-screen "Keep Shopping" navigation. 
+
+ 
+
+Environment:  
+
+ Chrome 
+
+ 
+
+Pre-conditions: 
+
+ 1. User is on a Product Detail Page. 
+2. Shopping cart is empty. 
+
+ 
+
+Target Item: Any item 
+
+ 
+
+Execution Steps: 
+
+Navigate to a Product Detail Page (PDP) for the Target Item. 
+
+Click the Add to Cart button. 
+
+Observe the "Item Added" confirmation pop-up or modal. 
+
+Verify the Cart Count in the header has updated (e.g., from 0 to 1). 
+
+Click the Browser's Back Button instead of the "Keep Shopping" button. 
+
+Verify the Cart Count on the previous page. 
+
+Click the Cart Icon to enter the shopping bag. 
+
+ 
+ 
+
+Expected Results: 
+
+The Cart Count in the header must remain at 1 after navigating back. It should not revert to 0. 
+
+Data Persistence: Upon entering the Cart page, the item added in Step 2 must be present. The subtotal must accurately reflect the item's price without requiring a manual page refresh. 
+
+ 
+
+Actual Result: PASS 
